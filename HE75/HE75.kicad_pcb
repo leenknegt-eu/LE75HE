@@ -88127,7 +88127,7 @@
 		)
 	)
 	(gr_text "BOOT"
-		(at 25.30625 138.6625 0)
+		(at 15.6 127.3 0)
 		(layer "B.SilkS")
 		(uuid "85cb8bd9-69d0-43be-99f4-dfcf73d45763")
 		(effects
@@ -88140,7 +88140,7 @@
 		)
 	)
 	(gr_text "RESET"
-		(at 32.10625 138.6625 0)
+		(at 41.5 126.9 0)
 		(layer "B.SilkS")
 		(uuid "b9d83229-558b-4d26-b8cd-461d7613d5fd")
 		(effects
